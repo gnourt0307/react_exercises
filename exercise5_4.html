@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <title>Exercise 5</title>
+
+    <style>
+      .header-bg {
+        background-color: #f28c22;
+      }
+
+      .footer-bg {
+        background-color: #f8cd7a;
+      }
+
+      .logo {
+        width: 360px;
+        height: 150px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-4">
+      <!-- Header -->
+      <div class="header-bg text-center py-2">
+        <img
+          src="./assets/fpt.png"
+          alt="FPT University Logo"
+          class="logo bg-white"
+        />
+
+        <nav class="mt-1">
+          <a href="#" class="text-white text-decoration-none mx-1">Home</a>
+          <a href="#about" class="text-white text-decoration-none mx-1"
+            >About</a
+          >
+          <a href="#contact" class="text-white text-decoration-none mx-1"
+            >Contact</a
+          >
+        </nav>
+      </div>
+
+      <!-- About -->
+      <section id="about" class="text-center mt-5">
+        <h2 class="fw-bold fs-4 mb-4">About</h2>
+        <p>This is the about section of the website.</p>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="text-center mt-4">
+        <h2 class="fw-bold fs-4 mb-4">Contact</h2>
+        <p>For any inquiries, please contact us at example@example.com.</p>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer-bg text-white text-center py-4 mt-5">
+        © 2023 Website. All rights reserved.
+      </footer>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
